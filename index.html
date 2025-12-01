@@ -1,0 +1,877 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Rahul Das | Data & Business Analyst</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Portfolio of Rahul Das – Data Analyst, Business Analyst and Sales Professional with experience in analytics, AI and flexible packaging industry." />
+  <style>
+    :root {
+      --bg: #f9fafb;
+      --bg-alt: #ffffff;
+      --text: #0f172a;
+      --muted: #6b7280;
+      --accent: #2563eb;
+      --accent-soft: rgba(37, 99, 235, 0.08);
+      --border: #e5e7eb;
+      --shadow-soft: 0 18px 40px rgba(15, 23, 42, 0.08);
+      --radius-lg: 18px;
+      --radius-xl: 26px;
+      --transition: 0.25s ease;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .page {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 24px 18px 56px;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: linear-gradient(to bottom, rgba(249, 250, 251, 0.98), rgba(249, 250, 251, 0.94), transparent);
+      backdrop-filter: blur(14px;
+    }
+
+    .nav {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 10px 18px 6px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .nav-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .nav-logo {
+      width: 32px;
+      height: 32px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 600;
+      font-size: 17px;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+      background: #ffffff;
+    }
+
+    .nav-title {
+      font-size: 15px;
+      font-weight: 600;
+    }
+
+    .nav-subtitle {
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 13px;
+    }
+
+    .nav-links a {
+      padding: 6px 10px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      color: var(--muted);
+      transition: var(--transition);
+    }
+
+    .nav-links a:hover {
+      border-color: var(--border);
+      background-color: #ffffff;
+      color: var(--text);
+    }
+
+    main {
+      margin-top: 24px;
+    }
+
+    section {
+      margin-bottom: 32px;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .section-title {
+      font-size: 20px;
+      font-weight: 600;
+    }
+
+    .section-tag {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--muted);
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 2.2fr) minmax(0, 1.8fr);
+      gap: 22px;
+      align-items: stretch;
+    }
+
+    .hero-main {
+      background: radial-gradient(circle at top left, var(--accent-soft), #ffffff);
+      border-radius: var(--radius-xl);
+      padding: 22px 22px 18px;
+      box-shadow: var(--shadow-soft);
+      border: 1px solid rgba(148, 163, 184, 0.35);
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 4px 10px 4px 4px;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.04);
+      font-size: 11px;
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+
+    .hero-badge-dot {
+      width: 18px;
+      height: 18px;
+      border-radius: 999px;
+      background: #000000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 10px;
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    .hero-title {
+      font-size: 28px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .hero-subtitle {
+      font-size: 15px;
+      color: var(--muted);
+      margin-bottom: 14px;
+      max-width: 560px;
+    }
+
+    .hero-summary {
+      font-size: 13px;
+      color: #4b5563;
+      margin-bottom: 18px;
+      max-width: 640px;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 11px;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+
+    .hero-meta span {
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.6);
+      background: rgba(255, 255, 255, 0.8);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .btn-primary,
+    .btn-ghost {
+      font-size: 13px;
+      padding: 9px 16px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .btn-primary {
+      background-color: #000000;
+      color: #ffffff;
+      box-shadow: 0 14px 30px rgba(15, 23, 42, 0.2);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 18px 40px rgba(15, 23, 42, 0.28);
+    }
+
+    .btn-ghost {
+      background-color: #ffffff;
+      border-color: var(--border);
+      color: var(--text);
+    }
+
+    .btn-ghost:hover {
+      background-color: #f3f4f6;
+    }
+
+    .hero-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .hero-links a {
+      padding: 4px 8px;
+      border-radius: 999px;
+      border: 1px dashed transparent;
+    }
+
+    .hero-links a:hover {
+      border-color: var(--border);
+      background-color: #ffffff;
+      color: var(--text);
+    }
+
+    .hero-aside {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .card {
+      background-color: var(--bg-alt);
+      border-radius: var(--radius-lg);
+      padding: 14px 14px 12px;
+      border: 1px solid var(--border);
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.03);
+    }
+
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 8px;
+      gap: 10px;
+    }
+
+    .card-title {
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .card-tag {
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--muted);
+    }
+
+    .pill-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      font-size: 11px;
+    }
+
+    .pill {
+      padding: 4px 8px;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.7);
+      background-color: #f9fafb;
+    }
+
+    .card-body {
+      font-size: 12px;
+      color: #4b5563;
+      margin-bottom: 6px;
+    }
+
+    .card-list {
+      list-style: none;
+      margin-top: 6px;
+      font-size: 12px;
+      color: #4b5563;
+    }
+
+    .card-list li {
+      margin-bottom: 4px;
+      padding-left: 16px;
+      position: relative;
+    }
+
+    .card-list li::before {
+      content: "•";
+      position: absolute;
+      left: 4px;
+      color: var(--accent);
+      font-size: 13px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .item-meta {
+      font-size: 11px;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    .item-title {
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 2px;
+    }
+
+    .item-subtitle {
+      font-size: 12px;
+      color: #4b5563;
+      margin-bottom: 6px;
+    }
+
+    .item-list {
+      list-style: none;
+      font-size: 12px;
+      color: #4b5563;
+    }
+
+    .item-list li {
+      margin-bottom: 4px;
+      padding-left: 14px;
+      position: relative;
+    }
+
+    .item-list li::before {
+      content: "–";
+      position: absolute;
+      left: 2px;
+    }
+
+    .item-footer {
+      margin-top: 6px;
+      font-size: 11px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      color: var(--muted);
+    }
+
+    .item-footer a {
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .contact-item {
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      background: #ffffff;
+      font-size: 12px;
+    }
+
+    .contact-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    .contact-value a {
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    footer {
+      margin-top: 24px;
+      font-size: 11px;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    @media (max-width: 880px) {
+      .hero {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .hero-main {
+        order: 1;
+      }
+
+      .hero-aside {
+        order: 2;
+      }
+
+      .grid-3 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .contact-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 640px) {
+      .page {
+        padding: 20px 14px 40px;
+      }
+
+      .nav {
+        padding: 10px 14px 6px;
+      }
+
+      .nav-links {
+        display: none;
+      }
+
+      .hero-title {
+        font-size: 24px;
+      }
+
+      .section-title {
+        font-size: 18px;
+      }
+
+      .grid-2,
+      .grid-3,
+      .contact-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .hero-main {
+        padding: 18px 16px 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <div class="nav-left">
+        <div class="nav-logo">RD</div>
+        <div>
+          <div class="nav-title">Rahul Das</div>
+          <div class="nav-subtitle">Data & Business Analyst</div>
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#achievements">Highlights</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <div class="page">
+    <main>
+      <section class="hero" id="top">
+        <div class="hero-main">
+          <div class="hero-badge">
+            <div class="hero-badge-dot">AI</div>
+            <span>Data Analytics · Business Strategy · Sales</span>
+          </div>
+          <h1 class="hero-title">Detail-oriented Data and Business Analyst with sales experience in the flexible packaging industry.</h1>
+          <p class="hero-subtitle">
+            I work at the intersection of analytics, AI and business development, converting raw data and market insights into decisions that improve revenue, efficiency and customer experience.
+          </p>
+          <p class="hero-summary">
+            With a background in Mechanical Engineering and a PGDM in Business Analytics, I combine technical skills in Python, SQL and Power BI with on-ground sales exposure in FMCG and flexible packaging. I enjoy understanding real business problems, structuring data around them and building practical solutions that teams can actually use.
+          </p>
+
+          <div class="hero-meta">
+            <span>Based in India · Open to full-time / hybrid roles</span>
+            <span>Focus: Data Analytics, Business Analytics, Sales Strategy</span>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#" class="btn-primary">
+              <span>Download Resume (PDF)</span>
+            </a>
+            <a href="#projects" class="btn-ghost">
+              <span>View Analytics Projects</span>
+            </a>
+          </div>
+
+          <div class="hero-links">
+            <span>Portfolio:</span>
+            <a href="https://MathtoData.com" target="_blank" rel="noreferrer">MathtoData.com</a>
+            <a href="https://github.com/ronrads" target="_blank" rel="noreferrer">github.com/ronrads</a>
+            <a href="https://www.linkedin.com/in/rahul-das-56a967227" target="_blank" rel="noreferrer">LinkedIn</a>
+          </div>
+        </div>
+
+        <aside class="hero-aside">
+          <div class="card">
+            <div class="card-header">
+              <div class="card-title">Snapshot</div>
+              <div class="card-tag">Profile</div>
+            </div>
+            <p class="card-body">
+              Data Analyst and Business Analyst with hands-on experience in:
+            </p>
+            <ul class="card-list">
+              <li>Sales and distribution in FMCG and flexible packaging.</li>
+              <li>Building dashboards and ML models for business decisions.</li>
+              <li>Translating business problems into data-driven solutions.</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <div class="card-title">Key Skills</div>
+              <div class="card-tag">Toolbox</div>
+            </div>
+            <div class="pill-list">
+              <span class="pill">Python (Pandas, NumPy, Scikit-learn)</span>
+              <span class="pill">SQL</span>
+              <span class="pill">Power BI</span>
+              <span class="pill">MS Excel (Advanced)</span>
+              <span class="pill">Machine Learning Basics</span>
+              <span class="pill">Data Cleaning and EDA</span>
+              <span class="pill">Dashboard Design</span>
+              <span class="pill">Business Problem Solving</span>
+              <span class="pill">Sales and Negotiation</span>
+              <span class="pill">Client Communication</span>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section id="about">
+        <div class="section-header">
+          <h2 class="section-title">About</h2>
+          <div class="section-tag">Background</div>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-header">
+              <div class="card-title">Who I am</div>
+            </div>
+            <p class="card-body">
+              I am Rahul Das, a data-driven professional who has moved from Mechanical Engineering and electric vehicle projects into Business Analytics and sales in the flexible packaging industry.
+              I enjoy understanding how a business really works in the market and then using analytics to remove bottlenecks, spot opportunities and support better decisions.
+            </p>
+            <p class="card-body">
+              Over time I have worked on analytics projects around insurance pricing, IT service management, ERP dashboards and AI-driven packaging recommendations, while also working directly with clients, distributors and brand teams in sales roles.
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <div class="card-title">Education and Training</div>
+            </div>
+            <ul class="card-list">
+              <li>PGDM – Business Analytics, PIBM</li>
+              <li>B.Tech – Mechanical Engineering</li>
+              <li>Diploma in Robotics – Axis Global Institute of Industrial Training, Chennai</li>
+              <li>Diploma in EV Powertrain Architecture and Energy Storage Systems – ISIE</li>
+              <li>Business Intelligence and Analytics – NPTEL</li>
+              <li>Prompt Engineering for AI Applications – Alison</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills">
+        <div class="section-header">
+          <h2 class="section-title">Skills</h2>
+          <div class="section-tag">Capabilities</div>
+        </div>
+        <div class="grid-3">
+          <div class="card">
+            <div class="card-header">
+              <div class="card-title">Analytics and Technical</div>
+            </div>
+            <ul class="card-list">
+              <li>Python: data wrangling, basic modelling, automation scripts.</li>
+              <li>SQL: joins, aggregations, subqueries, basic performance tuning.</li>
+              <li>Power BI: data modelling, DAX basics, interactive dashboards.</li>
+              <li>Excel: lookup functions, pivot tables, what-if analysis.</li>
+              <li>Machine learning basics: regression, classification, evaluation.</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <div class="card-title">Business and Domain</div>
+            </div>
+            <ul class="card-list">
+              <li>Sales and distribution in FMCG and flexible packaging.</li>
+              <li>Understanding client packaging requirements and constraints.</li>
+              <li>Channel management and distributor coordination.</li>
+              <li>Market research and competitor mapping.</li>
+              <li>Pricing conversations and value-based selling.</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <div class="card-title">Core Strengths</div>
+            </div>
+            <ul class="card-list">
+              <li>Problem solving and structured thinking.</li>
+              <li>Decision making under constraints.</li>
+              <li>Leadership and team collaboration.</li>
+              <li>Adaptability and willingness to learn.</li>
+              <li>Time management and ownership of outcomes.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience">
+        <div class="section-header">
+          <h2 class="section-title">Experience</h2>
+          <div class="section-tag">Work</div>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <div class="item-meta">Sales Professional – Flexible Packaging</div>
+            <div class="item-title">Sales and Business Development</div>
+            <div class="item-subtitle">Flexible packaging manufacturer · India</div>
+            <ul class="item-list">
+              <li>Manage B2B sales conversations with brands and converters for laminated and mono-material packaging structures.</li>
+              <li>Gather detailed requirements on product, barrier properties and sustainability to propose optimal packaging solutions.</li>
+              <li>Coordinate with production and technical teams to convert requirements into feasible, cost-effective structures.</li>
+              <li>Use Excel and Power BI to track leads, opportunities and margins, creating simple dashboards for management.</li>
+            </ul>
+            <div class="item-footer">
+              <span>Domain: Flexible packaging, FMCG</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="item-meta">Sales and Distribution Trainee Intern</div>
+            <div class="item-title">ITC North-East – Sales and Distribution</div>
+            <div class="item-subtitle">Project: How technology is helping to drive ITC business</div>
+            <ul class="item-list">
+              <li>Studied the evolution from manual order booking to digital tools (Vajra 3.0, Pace 3.0) across distributors in the region.</li>
+              <li>Mapped how technology improved order accuracy, stock visibility and market coverage.</li>
+              <li>Collected and analysed field data to suggest ways to improve adoption and usage quality among sales teams.</li>
+            </ul>
+            <div class="item-footer">
+              <span>Tools: Excel, basic analytics</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects">
+        <div class="section-header">
+          <h2 class="section-title">Selected Projects</h2>
+          <div class="section-tag">Analytics and AI</div>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <div class="item-meta">AI for Flexible Packaging</div>
+            <div class="item-title">AI Recommendation Model for Packaging Structures</div>
+            <div class="item-subtitle">Flexible packaging industry</div>
+            <ul class="item-list">
+              <li>Designed an AI-driven recommendation model that maps product type, shelf life and barrier needs to suitable laminate structures.</li>
+              <li>Captured barrier properties, material combinations and constraints (cost, recyclability) to generate practical options for sales teams.</li>
+              <li>Helps non-technical users quickly shortlist structures instead of relying only on manual trial and expert memory.</li>
+            </ul>
+            <div class="item-footer">
+              <span>Tech: Python, Excel, domain knowledge</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="item-meta">IT Services Analytics</div>
+            <div class="item-title">IT Service Desk Ticket Analytics</div>
+            <div class="item-subtitle">Conceptual ML project</div>
+            <ul class="item-list">
+              <li>Explored how ticket data (priority, category, SLA outcome) can be used to predict resolution time and ticket escalation risk.</li>
+              <li>Outlined a workflow using classification/regression models to assist operations teams in triaging and prioritising tickets.</li>
+              <li>Mapped ITIL processes to data features to keep the model aligned with real service desk operations.</li>
+            </ul>
+            <div class="item-footer">
+              <span>Tech: Python, ML concepts, ITSM domain</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="item-meta">Insurance Analytics</div>
+            <div class="item-title">Medical Insurance Charges Prediction</div>
+            <div class="item-subtitle">Machine learning mini-project</div>
+            <ul class="item-list">
+              <li>Built a regression model to estimate insurance charges using variables such as age, BMI, region and smoker status.</li>
+              <li>Performed data cleaning, EDA and feature engineering to understand which factors drive premium amounts.</li>
+              <li>Evaluated model performance and discussed implications for pricing and customer segmentation.</li>
+            </ul>
+            <div class="item-footer">
+              <span>Tech: Python (Pandas, Scikit-learn), EDA</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="item-meta">ERP and Dashboards</div>
+            <div class="item-title">ERP-Style Sales and Inventory Dashboard</div>
+            <div class="item-subtitle">Analytics and reporting</div>
+            <ul class="item-list">
+              <li>Designed a dashboard structure inspired by ERP systems to track orders, inventory and customer trends.</li>
+              <li>Experimented with integrating AI-style recommendations for low-moving stock and potential cross-sell opportunities.</li>
+              <li>Focused on business questions such as stock-out risk, channel contribution and margin visibility.</li>
+            </ul>
+            <div class="item-footer">
+              <span>Tech: Power BI / Excel, analytics thinking</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="achievements">
+        <div class="section-header">
+          <h2 class="section-title">Achievements and Activities</h2>
+          <div class="section-tag">Highlights</div>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-header">
+              <div class="card-title">Awards</div>
+            </div>
+            <ul class="card-list">
+              <li>Best Future Car Award and Youth Award at Asia’s largest Electric Solar Vehicle Championship (2019) as part of the core team.</li>
+              <li>Led multi-disciplinary coordination between design, fabrication, testing and sponsorship teams.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="card-header">
+              <div class="card-title">Beyond Work</div>
+            </div>
+            <ul class="card-list">
+              <li>Strong interest in technology, AI and practical applications of analytics in real businesses.</li>
+              <li>Enjoy playing musical instruments and collaborating in creative teams.</li>
+              <li>Regularly explore new tools and courses related to data, ML and business strategy.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="section-header">
+          <h2 class="section-title">Contact</h2>
+          <div class="section-tag">Get in touch</div>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-item">
+            <div class="contact-label">Email</div>
+            <div class="contact-value">
+              <a href="mailto:rdron8876@gmail.com">rdron8876@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-label">LinkedIn</div>
+            <div class="contact-value">
+              <a href="https://www.linkedin.com/in/rahul-das-56a967227" target="_blank" rel="noreferrer">
+                linkedin.com/in/rahul-das-56a967227
+              </a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-label">GitHub</div>
+            <div class="contact-value">
+              <a href="https://github.com/ronrads" target="_blank" rel="noreferrer">github.com/ronrads</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-label">Portfolio</div>
+            <div class="contact-value">
+              <a href="https://MathtoData.com" target="_blank" rel="noreferrer">MathtoData.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-label">Location</div>
+            <div class="contact-value">
+              India · Open to relocation
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-label">Availability</div>
+            <div class="contact-value">
+              Full-time analytics and business roles
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      © <span id="year"></span> Rahul Das · Portfolio
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
